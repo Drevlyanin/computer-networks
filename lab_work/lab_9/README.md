@@ -4,9 +4,9 @@
 
 ## Виконані практичні курси
 
-1. [Linux Fundamentals](https://killercoda.com/mentorchita/scenario/linux_fundamentals) — командний рядок, файли й каталоги, фільтрація тексту, редактор `vi`, пошук, `curl`, канали, посилання та архіви.
-2. [Basics Linux Admin — Utils](https://killercoda.com/mentorchita/scenario/Linux_basics_adm) — процеси, користувачі й групи, `sudo`, пакети, служби та права доступу. Запрошення оболонки змінено на `Павлюк >`.
-3. [Rocky Linux Interactive Environments](https://killercoda.com/mentorchita/course/ws_text_rocky) — пакетний менеджер DNF і налаштування Firewalld: HTTP, зони, NAT та перенаправлення портів.
+1. [Linux Fundamentals](https://killercoda.com/mentorchita/scenario/linux_fundamentals): командний рядок, файли й каталоги, фільтрація тексту, редактор `vi`, пошук, `curl`, канали, посилання та архіви.
+2. [Basics Linux Admin — Utils](https://killercoda.com/mentorchita/scenario/Linux_basics_adm): процеси, користувачі й групи, `sudo`, пакети, служби та права доступу.
+3. [Rocky Linux Interactive Environments](https://killercoda.com/mentorchita/course/ws_text_rocky): пакетний менеджер DNF і налаштування Firewalld: HTTP, зони, NAT та перенаправлення портів.
 
 ## Матеріали
 
